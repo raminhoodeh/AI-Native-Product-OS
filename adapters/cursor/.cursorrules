@@ -1,0 +1,27 @@
+# AI-Native Product Manager OS Cursor Rules
+
+Use `core/` as the source of truth.
+
+Read first:
+
+- `README.md`
+- `OS_MANIFEST.md`
+- `core/context-library/base/README.md`
+- `core/workflows/README.md`
+- `core/workflows/workflow-routing.md`
+
+When the user asks for product work:
+
+1. Choose the workflow from `core/workflows/workflow-routing.md`.
+2. Read the selected workflow file.
+3. Read only the context files listed in that workflow's `Context To Read`.
+4. Follow the workflow's `Steps`, `Output`, and `Quality Checklist`.
+5. Write generated work to `outputs/` unless the workflow says to update a context file.
+
+Rules:
+
+- Keep `core/` universal and runtime-neutral.
+- Keep private/local material in `.local/`.
+- Do not add credentials, local paths, real company data, or generated dependency folders to the distributable OS.
+- Do not invent metrics, quotes, customers, or stakeholder names.
+- If context is missing, ask only for the minimum information needed or state assumptions clearly.

@@ -1,0 +1,25 @@
+.env
+.env.*
+.local/
+.DS_Store
+*.log
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+credentials/
+secrets/
+node_modules/
+__pycache__/
+dist/
+build/
+.venv/
+venv/
+.claude/settings.local.json
+
+# Runtime outputs are local by default. Keep folder placeholders.
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/**/.gitkeep
+!outputs/README.md
